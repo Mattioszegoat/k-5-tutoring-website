@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Afework K-5 Tutoring Program</title>
+  <style>
+    body {
+      font-family: Verdana, sans-serif;
+      background-color: #e6f2ff;
+      color: #0d1a26;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #004080;
+      color: white;
+      padding: 2.5em;
+      font-size: 3em;
+      font-weight: 800;
+    }
+    section {
+      padding: 3em 1em;
+      max-width: 800px;
+      margin: 3em auto;
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+    h2 {
+      color: #004080;
+      font-size: 3em;
+      margin-bottom: 0.5em;
+      font-weight: 900;
+    }
+    .subtext {
+      font-size: 2em;
+      margin-top: 1em;
+      font-weight: 700;
+    }
+    .location {
+      font-size: 2em;
+      margin-top: 1em;
+      font-style: italic;
+      font-weight: 700;
+    }
+    .contact-section {
+      padding: 2.5em 1em;
+      max-width: 650px;
+      margin: 2em auto;
+      background-color: #d9e6f2;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+    .contact-section h2 {
+      font-size: 2.4em;
+      margin-bottom: 0.7em;
+    }
+    .contact-section p {
+      font-size: 1.5em;
+      margin-top: 1.2em;
+      line-height: 1.6em;
+    }
+    footer {
+      background-color: #004080;
+      color: white;
+      padding: 1.8em;
+      font-size: 1.2em;
+      font-weight: 600;
+      margin-top: 3em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    The Afework <span style="font-size:1.3em;">K-5</span> Tutoring Program
+  </header>
+
+  <section>
+    <h2>Free Tutoring in Math & Reading</h2>
+    <p class="subtext">For <span style="font-size:1.3em; font-weight:900;">K-5</span> students — completely free and open to all.</p>
+    <p class="subtext">Every Saturday from 11:00 AM to 1:00 PM</p>
+    <p class="subtext">No sign-up needed — just come and join us!</p>
+    <p class="location">Location: Pending</p>
+  </section>
+
+  <section class="contact-section">
+    <h2>Contact / Questions</h2>
+    <p>Email me at: <a href="mailto:matthewafework304@gmail.com">matthewafework304@gmail.com</a></p>
+    <p>If you want, you may support this program by donating. I am also building a scholarship website to help high school students in need. Any support will go directly toward making that project a reality and giving students more opportunities.</p>
+  </section>
+
+  <footer>
+    © 2025 Afework K-5 Tutoring
+  </footer>
+</body>
+</html>
